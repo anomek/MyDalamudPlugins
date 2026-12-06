@@ -2,13 +2,14 @@
   "Author": "Anomek",
   "Name": "Tomestone Viewer",
   "InternalName": "TomestoneViewer",
-  "AssemblyVersion": "0.3.0.1",
-  "Description": "View high-end content prog from Tomestone.gg in-game. Add a context menu to open someone's logs.",
+  "AssemblyVersion": "0.3.0.2",
+  "Description": "Check prog points in savage and ultimate raids for your party or any player, straight from Tomestone.gg.\n    • Context menu entry to view anyone's prog\n    • FFLogs (optional, needs your own FFLogs API client): clear counts for cleared encounters\n    • PlayerTrack: if installed, your notes about players next to their name\n    • PF Radar (optional, off by default): check who's in a party finder listing and their prog point before you join",
   "ApplicableVersion": "any",
   "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
   "Tags": [
     "FFLogs",
-    "Tomestone"
+    "Tomestone",
+    "Party Finder"
   ],
   "DalamudApiLevel": 15,
   "LoadRequiredState": 0,
