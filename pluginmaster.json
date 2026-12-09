@@ -66,7 +66,7 @@
         "Description": "Check prog points in savage and ultimate raids for your party or any player, straight from Tomestone.gg.\n    \u2022 Context menu entry to view anyone's prog\n    \u2022 FFLogs (optional, needs your own FFLogs API client): clear counts for cleared encounters\n    \u2022 PlayerTrack: if installed, your notes about players next to their name\n    \u2022 PF Radar (optional, off by default): check who's in a party finder listing and their prog point before you join",
         "Changelog": "https://github.com/anomek/TomestoneViewer/releases",
         "InternalName": "TomestoneViewer",
-        "AssemblyVersion": "0.3.0.2",
+        "AssemblyVersion": "0.3.0.3",
         "RepoUrl": "https://github.com/Anomek/TomestoneViewer",
         "ApplicableVersion": "any",
         "Tags": [
@@ -77,8 +77,9 @@
         "DalamudApiLevel": 15,
         "IconUrl": "https://github.com/Anomek/TomestoneViewer/raw/master/images/icon.png",
         "ImageUrls": [
-            "https://github.com/anomek/TomestoneViewer/raw/master/images/image1.png",
-            "https://github.com/anomek/TomestoneViewer/raw/master/images/image2.png"
+            "https://github.com/anomek/TomestoneViewer/raw/master/images/party.png",
+            "https://github.com/anomek/TomestoneViewer/raw/master/images/pf_radar_small.png",
+            "https://github.com/anomek/TomestoneViewer/raw/master/images/config.png"
         ],
         "DownloadLinkInstall": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
         "IsHide": false,
@@ -86,6 +87,6 @@
         "DownloadLinkTesting": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
         "DownloadLinkUpdate": "https://github.com/Anomek/TomestoneViewer/releases/latest/download/latest.zip",
         "DownloadCount": 3064,
-        "LastUpdate": "1796585606"
+        "LastUpdate": "1796792123"
     }
 ]
